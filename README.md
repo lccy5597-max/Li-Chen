@@ -1,2 +1,3 @@
-# Li-Chen
-My personal stash
+# *Hi everyone* 👋
+## My name is Li Chen
+## My hobby is sports, like playing table tennis.
